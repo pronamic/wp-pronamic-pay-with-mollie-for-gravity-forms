@@ -9,6 +9,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+
+- Fixed translations being loaded before `init` by the Mollie manual URL ([pronamic/wp-pay-core#201](https://github.com/pronamic/wp-pay-core/issues/201)).
+
 ## [1.16.1] - 2026-12-23
 
 ### Changed
