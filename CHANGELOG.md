@@ -9,6 +9,25 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.16.1] - 2026-12-23
+
+### Changed
+
+- Removed the `load_plugin_textdomain()` call, WordPress loads the translations automatically.
+- Updated the PayPal and Triodos Bank logos to their new branding.
+- The plugin package is considerably smaller, because the Triodos Bank card background no longer contains a 2.2 MB image.
+
+### Composer
+
+- Changed `wp-pay/core` from `v4.35.0` to `v4.37.1`.
+	Release notes: https://github.com/pronamic/wp-pay-core/releases/tag/v4.37.1
+- Changed `pronamic/wp-pay-logos` from `v2.3.2` to `v2.3.4`.
+	Release notes: https://github.com/pronamic/wp-pay-logos/releases/tag/v2.3.4
+
+Full set of changes: [`1.16.0...1.16.1`][1.16.1]
+
+[1.16.1]: https://github.com/pronamic/wp-pronamic-pay-with-mollie-for-gravity-forms/compare/v1.16.0...v1.16.1
+
 ## [1.16.0] - 2026-11-18
 
 ### Changed
