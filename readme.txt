@@ -2,7 +2,7 @@
 Contributors: pronamic
 Tags: pronamic, pay, mollie, gravity, gravityforms
 Requires at least: 6.8
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 8.3
 Stable tag: 1.16.1
 License: GPLv2 or later
