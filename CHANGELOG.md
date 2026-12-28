@@ -9,9 +9,31 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.17.0] - 2026-12-28
+
+### Changed
+
+- Gravity Forms: changed the markup of the icon display modes of the payment method and issuer fields to the Gravity Forms choice markup and moved the inline styles to a stylesheet. Custom CSS for `.gfield_radio li` may need to be adjusted.
+- Gravity Forms: the first payment method is now selected by default in the icon display modes, unless the field has a placeholder.
+
 ### Fixed
 
 - Fixed translations being loaded before `init` by the Mollie manual URL ([pronamic/wp-pay-core#201](https://github.com/pronamic/wp-pay-core/issues/201)).
+- Gravity Forms: fixed translations being loaded before `init` on the form admin pages by the payment method and issuer fields. ([pronamic/wp-pronamic-pay-gravityforms#76](https://github.com/pronamic/wp-pronamic-pay-gravityforms/issues/76))
+- Gravity Forms: fixed the layout, keyboard accessibility and selected state of the icon display modes of the payment method and issuer fields. ([pronamic/wp-pronamic-pay-gravityforms#77](https://github.com/pronamic/wp-pronamic-pay-gravityforms/issues/77))
+- Gravity Forms: fixed no payment being started for submissions through `admin-ajax.php` and `admin-post.php`. ([pronamic/wp-pronamic-pay-gravityforms#80](https://github.com/pronamic/wp-pronamic-pay-gravityforms/issues/80))
+- Mollie: fixed payments being aborted when linking the Mollie customer to a WordPress user fails, the failure is now added as a payment note. ([pronamic/wp-pronamic-pay-mollie#117](https://github.com/pronamic/wp-pronamic-pay-mollie/issues/117))
+
+### Composer
+
+- Changed `wp-pay-extensions/gravityforms` from `v4.14.0` to `v4.15.0`.
+	Release notes: https://github.com/pronamic/wp-pronamic-pay-gravityforms/releases/tag/v4.15.0
+- Changed `wp-pay-gateways/mollie` from `v4.22.0` to `v4.22.1`.
+	Release notes: https://github.com/pronamic/wp-pronamic-pay-mollie/releases/tag/v4.22.1
+
+Full set of changes: [`1.16.1...1.17.0`][1.17.0]
+
+[1.17.0]: https://github.com/pronamic/wp-pronamic-pay-with-mollie-for-gravity-forms/compare/v1.16.1...v1.17.0
 
 ## [1.16.1] - 2026-12-23
 
